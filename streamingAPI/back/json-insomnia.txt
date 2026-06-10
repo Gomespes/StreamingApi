@@ -1,0 +1,58 @@
+*Plano:
+
+GET Listar
+http://localhost:3000/plano
+
+GET Listar por ID
+http://localhost:3000/plano/1
+
+POST Criar
+http://localhost:3000/plano
+
+{
+  "nome": "TesteCriação",
+  "valor": 0.0000001,
+  "duracaomeses": 1
+}
+
+PUT Atualizar
+http://localhost:3000/plano/1
+
+{
+  "nome": "TesteUpdate",
+  "valor": 0.2,
+  "duracaomeses": 2
+} 
+
+DELETE Deletar
+http://localhost:3000/plano/1
+
+-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-
+
+*Assinatura:
+
+GET Listar
+http://localhost:3000/assinatura
+
+GET Listar por ID
+http://localhost:3000/assinatura/3
+
+POST Criar
+http://localhost:3000/assinatura
+
+{
+  "nomecliente": "Jorge",
+  "idplano": 1
+}
+
+PUT Atualizar  (Se estiver expirada ou com status errado vai corrigir)
+http://localhost:3000/assinatura/3
+
+{
+  "nomecliente": "João Silva",
+  "idplano": 3
+}
+
+DELETE Deletar
+
+http://localhost:3000/assinatura/3

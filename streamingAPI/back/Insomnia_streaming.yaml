@@ -1,0 +1,372 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1770770683097
+  modified: 1770770683097
+  description: ""
+collection:
+  - name: Viacep
+    meta:
+      id: fld_41481e5ef8a44356935472a304ce6c72
+      created: 1770770765927
+      modified: 1770770765927
+      sortKey: -1770770765927
+      description: ""
+  - name: PokemonAPI
+    meta:
+      id: fld_9b62d281f7044d36a773f5a631b499d0
+      created: 1770771766280
+      modified: 1770771766280
+      sortKey: -1770771766280
+      description: ""
+  - name: API1
+    meta:
+      id: fld_e95928acf1a246149dbad52476abbd01
+      created: 1772577369167
+      modified: 1772578128493
+      sortKey: -1772577369167
+      description: ""
+  - name: API2
+    meta:
+      id: fld_137e21a99fc94367a6ea4366fa5e57e6
+      created: 1774391651337
+      modified: 1774391651337
+      sortKey: -1774391651337
+      description: ""
+    children:
+      - name: aluno
+        meta:
+          id: fld_a7d81005ca124a8ab3c51e54bb444742
+          created: 1775605205208
+          modified: 1775605239521
+          sortKey: -1775605205208
+          description: ""
+      - name: usuario
+        meta:
+          id: fld_d4417775e53e451da79925dd06d2c831
+          created: 1775605261135
+          modified: 1775605261135
+          sortKey: -1775605261135
+          description: ""
+  - name: Mecanica
+    meta:
+      id: fld_430a05e5fbb64e5fb7eb6af59574e286
+      created: 1775870462123
+      modified: 1775870462123
+      sortKey: -1775870462123
+      description: ""
+    children:
+      - name: Servico
+        meta:
+          id: fld_a2db87835a984f6fb2353c46c76cd09d
+          created: 1775870489007
+          modified: 1775870583985
+          sortKey: -1775870583905
+          description: ""
+  - name: streaming
+    meta:
+      id: fld_03ebd3a608dd4e10bfbcf52f7bef776a
+      created: 1778019669135
+      modified: 1778019669135
+      sortKey: -1778019669135
+      description: ""
+    children:
+      - name: Plano
+        meta:
+          id: fld_ac64a1fec2714c73a387cea051286dd6
+          created: 1778020948580
+          modified: 1778020948580
+          sortKey: -1778020948580
+          description: ""
+        children:
+          - url: localhost:3000/plano
+            name: GET /plano
+            meta:
+              id: req_d185a9b5188c44cc92084229e88af24d
+              created: 1778019689120
+              modified: 1778020964802
+              isPrivate: false
+              description: ""
+              sortKey: -1778020955785
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/plano/5
+            name: GET /plano/:id
+            meta:
+              id: req_a8da60cf3ead4aefb16d038aa852d0d1
+              created: 1778019754234
+              modified: 1778020966961
+              isPrivate: false
+              description: ""
+              sortKey: -1778020955760
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/plano
+            name: POST /plano
+            meta:
+              id: req_33a02ec87c684b08afeaf36eb408c039
+              created: 1778020636217
+              modified: 1778020961512
+              isPrivate: false
+              description: ""
+              sortKey: -1778020955935
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nome": "TesteCriação",
+                  "valor": 0.0000001,
+                  "duracaomeses": 1
+                } 
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/plano/5
+            name: PUT /plano/:id
+            meta:
+              id: req_1559f09d375748b49f9ae5485a6e4bf0
+              created: 1778020809234
+              modified: 1778020958368
+              isPrivate: false
+              description: ""
+              sortKey: -1778020955835
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nome": "TesteUpdate",
+                  "valor": 0.2,
+                  "duracaomeses": 2
+                } 
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/plano/4
+            name: DELETE /plano/:id
+            meta:
+              id: req_7a52c78e625345509134432ac76ba4e7
+              created: 1778020880579
+              modified: 1778020955768
+              isPrivate: false
+              description: ""
+              sortKey: -1778020955735
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Assinatura
+        meta:
+          id: fld_c2c3b38117d14ce4aa7a29ea788bbfa4
+          created: 1778020990536
+          modified: 1778020990536
+          sortKey: -1778020990536
+          description: ""
+        children:
+          - url: localhost:3000/assinatura
+            name: GET /assinatura
+            meta:
+              id: req_42ecb0ed14c9409bac35dd90e95f3085
+              created: 1778020995993
+              modified: 1778021053283
+              isPrivate: false
+              description: ""
+              sortKey: -1778020995993
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/assinatura/1
+            name: GET /assinatura/:id
+            meta:
+              id: req_08b89317358c4590aa75c6ff16a1d822
+              created: 1778021075167
+              modified: 1778021088451
+              isPrivate: false
+              description: ""
+              sortKey: -1778020975964
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/assinatura
+            name: POST /assinatura
+            meta:
+              id: req_24eab4fe94074618bea6369f4fb7bcfb
+              created: 1778021103792
+              modified: 1778021255817
+              isPrivate: false
+              description: ""
+              sortKey: -1778020985978.5
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nomecliente": "Jorge",
+                  "idplano": 1
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/assinatura/5
+            name: PUT /assinatura/:id
+            meta:
+              id: req_ef514e40b86e489da4d428a0080cc159
+              created: 1778021116809
+              modified: 1778022326956
+              isPrivate: false
+              description: ""
+              sortKey: -1778020965949.5
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "nomecliente": "Alterado pq tava errado",
+                  "idplano": 2
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/assinatura/3
+            name: DELETE /assinatura/:id
+            meta:
+              id: req_f8a203e9be744a0b8835c482eab9e66c
+              created: 1778021141489
+              modified: 1778021404150
+              isPrivate: false
+              description: ""
+              sortKey: -1778020970956.75
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/12.5.0
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1770770695937
+    modified: 1770770695937
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1770770695931
+    modified: 1770770695931
+    isPrivate: false
